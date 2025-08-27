@@ -1848,6 +1848,46 @@ import math
 - **O(n)**: Hash tables, additional arrays, memoization
 - **O(n²)**: 2D arrays, adjacency matrices
 
+unicodedata (Unicode utilities)
+│
+├── Character Info
+│   ├── name(ch)         
+│   │   e.g. name("😊") → "SMILING FACE WITH SMILING EYES"
+│   ├── lookup(name)     
+│   │   e.g. lookup("LATIN CAPITAL LETTER A") → "A"
+│   └── unidata_version  
+│       e.g. unidata_version → "15.0.0"
+│
+├── Text Properties
+│   ├── category(ch)     
+│   │   e.g. category("A") → "Lu" (Letter, uppercase)
+│   ├── bidirectional(ch)
+│   │   e.g. bidirectional("א") → "R" (Right-to-Left)
+│   ├── combining(ch)    
+│   │   e.g. combining("\u0301") → 230 (combining acute accent)
+│   └── mirrored(ch)     
+│       e.g. mirrored("(") → 1   ; mirrored("A") → 0
+│
+├── Normalization
+│   └── normalize(form, s) 
+│       e.g. "é" == "e\u0301" → False  
+│       normalize("NFC", "e\u0301") == "é" → True
+│
+├── Numbers
+│   ├── decimal(ch)      
+│   │   e.g. decimal("9") → 9
+│   ├── digit(ch)        
+│   │   e.g. digit("②") → 2
+│   └── numeric(ch)      
+│       e.g. numeric("四") → 4.0  
+│            numeric("⅔") → 0.666...
+│
+└── Layout / Display
+    └── east_asian_width(ch) 
+        e.g. east_asian_width("A") → "Na" (Narrow)  
+             east_asian_width("你") → "W"  (Wide)  
+             east_asian_width("｡") → "H"  (Halfwidth)
+
 ---
 
 *Happy coding! 🚀*
