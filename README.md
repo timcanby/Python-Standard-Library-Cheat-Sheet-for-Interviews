@@ -1,4 +1,3 @@
-# Python-Standard-Library-Cheat-Sheet-for-Interviews
 
 # 🐍 Python Standard Library Cheat Sheet for Interviews
 
